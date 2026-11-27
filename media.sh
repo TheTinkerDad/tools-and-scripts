@@ -268,6 +268,7 @@ case "$MODE" in
   close) close_volumes ;;
   status) status_volumes ;;
   setup) setup_environment ;;
+  create) create_volume "$2" ;;
   create-test) create_volume_test "$2" ;;
   *)
     echo "Invalid mode: $MODE"
